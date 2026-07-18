@@ -35,7 +35,6 @@ Some of my older and lower-maintenance repositories live on GitLab.
 
 They may receive updates or support less often than the hobby projects and experiments I share here on GitHub.
 
-👉 [gitlab.com/ssa.2u99](https://gitlab.com/ssa.2u99)
 
 ---
 
@@ -51,6 +50,6 @@ They may receive updates or support less often than the hobby projects and exper
 
 <div align="center">
 
-💡 Building, learning, experimenting—and sharing the journey.
+💡 Building, learning, experimenting, and sharing the journey.
 
 </div>
